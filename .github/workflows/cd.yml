@@ -1,3 +1,4 @@
+
 name: cd
 
 on:
@@ -30,6 +31,9 @@ jobs:
 
       - name: Generate
         run: yarn run generate
+
+      - name: Preserve custom domain
+        run: echo "jimwaring.co.uk" > dist/CNAME
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v3
