@@ -1,7 +1,7 @@
 import { defineNuxtConfig } from '@nuxt/bridge'
 
-const name = 'Janet Doe'
-const dates = 'July 29th 1958 - Jan 4th 2021'
+const name = 'Jim Waring'
+const dates = '17th August 1932 - 18th November 2026'
 
 export default defineNuxtConfig ({
   bridge: false,
@@ -19,7 +19,7 @@ export default defineNuxtConfig ({
     },
     get title() {
       delete this.title
-      return this.title =  'In loving memory of ' + name
+      return this.title =  'In celebration of ' + name
     },
     meta: [
       { charset: 'utf-8' },
