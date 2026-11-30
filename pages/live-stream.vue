@@ -6,7 +6,7 @@
     <div class="section details">
       <!-- CONTENT START -->
       <h1 class="title">Service Livestream</h1>
-      <p>If you are unable to attend in person, we hope that you will join us virtually. The service will be held on <strong>Wednesday 9th December</strong>, at Arun Crematorium.</p>
+      <p>If you are unable to attend in person, we hope that you will join us virtually. The service will be held at <strong>2:30pm, on Wednesday 9th December</strong>, at Arun Crematorium.</p>
       <p>A recording will be viewable for 28 days after the service.</p>
       <p><strong><a class="button" target="_blank" rel=”noopener” href="https://watch.obitus.com">Livestream - watch.obitus.com</a></strong></p>
       <ul class="fa-ul">

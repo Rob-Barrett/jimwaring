@@ -173,7 +173,7 @@ html {
     align-items: flex-start;
     text-align: left;
     padding: 40px;
-    justify-content: normal;
+    justify-content: center;
     overflow: auto;
     height: 100vh;
 
