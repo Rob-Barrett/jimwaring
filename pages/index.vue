@@ -5,8 +5,8 @@
     </div>
     <div class="section tribute">
       <!-- CONTENT START -->
-      <h1 class="title">In Loving Memory</h1>
-      <img height="292" src="~/assets/frontimage.jpg" alt="In loving memory" />
+      <h1 class="title">In celebration of</h1>
+      <img height="292" src="~/assets/frontimage.jpg" alt="Photo of Jim Waring" />
       <div class="subtitle"><div class="name">{{ $config.name }}</div>{{ $config.dates }}</div>
       <!-- CONTENT END -->
     </div>

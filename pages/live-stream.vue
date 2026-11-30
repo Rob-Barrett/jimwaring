@@ -6,17 +6,12 @@
     <div class="section details">
       <!-- CONTENT START -->
       <h1 class="title">Service Livestream</h1>
-      <p>As attendance is restricted due to COVID-19 we hope that you will join us virtually. The services will be held on <em>Thursday January 28th 2021</em>, first at Church address then at Crematorium address.</p>
-      <h2>Church Service</h2>
-      <p>The church service is being performed at Church address
-      </p>
-      <a class="button" target="_blank" rel=”noopener” href="">Livestream - 10:30am</a>
-      <h2>Crematorium</h2>
-      <p>The service is being held at Crematorium address</p>
-      <a class="button" target="_blank" rel=”noopener” href="">Livestream - 12:00pm</a>
+      <p>If you are unable to attend in person, we hope that you will join us virtually. The service will be held on <strong>Wednesday 9th December</strong>, at Arun Crematorium.</p>
+      <p>A recording will be viewable for 28 days after the service.</p>
+      <p><strong><a class="button" target="_blank" rel=”noopener” href="https://watch.obitus.com">Livestream - watch.obitus.com</a></strong></p>
       <ul class="fa-ul">
-        <ListItem>Username: <span class="highlight">test123</span> <CopyButton text="test123"></CopyButton></ListItem>
-        <ListItem>Password: <span class="highlight">password123</span> <CopyButton text="password123"></CopyButton></ListItem>
+        <ListItem>Username: <span class="highlight">muqo9829</span> <CopyButton text="muqo9829"></CopyButton></ListItem>
+        <ListItem>Password: <span class="highlight">488893</span> <CopyButton text="488893"></CopyButton></ListItem>
       </ul>
       <!-- CONTENT END -->
     </div>
