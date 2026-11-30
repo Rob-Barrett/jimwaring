@@ -154,7 +154,6 @@ html {
 
   &.tribute {
     background: $background;
-    justify-content: space-evenly;
     overflow: auto;
     height: 100vh;
     @media (max-height: 600px) {
