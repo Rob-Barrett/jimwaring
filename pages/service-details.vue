@@ -8,8 +8,7 @@
         <h1 class="title">Service details</h1>
 
         <h2>Crematorium Service <span>2:30pm</span></h2>
-        <p><strong><a href="#">Hello</a></strong></p>
-        <p><strong><a href="https://maps.app.goo.gl/MXrjMCN7SsUhB5b4A" target"_blank">Arun Crematorium</a></strong><br />
+        <p><strong><a href="https://maps.app.goo.gl/MXrjMCN7SsUhB5b4A" target="_blank">Arun Crematorium</a></strong><br />
         Grevatt's Ln<br />
         Yapton<br />
         Arundel BN18 0LW</p>
