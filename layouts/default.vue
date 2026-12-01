@@ -319,4 +319,9 @@ ul {
 .svg-inline--fa.fa-fw {
     width: 1.25em;
 }
+
+.maplink {
+    font-weight: bold;
+    color: #fff;
+}
 </style>
