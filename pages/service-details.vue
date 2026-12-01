@@ -20,7 +20,8 @@
         <p>The family would like to invite you to raise a glass for Jim, from 4pm onwards, at:</p>
         <p><strong>The Walnut Tree</strong><br />
         Vinnetrow Rd, Runcton,<br />
-        Chichester PO20 1QB<p>
+        Chichester PO20 1QB</p>
+        <p><a href="https://maps.app.goo.gl/a7DrpjBrVQY5m2ns6" target="_blank" class="maplink">Google Maps</a></p>
         <p>There is ample parking at the pub.<p>
         <!-- CONTENT END -->
     </div>
