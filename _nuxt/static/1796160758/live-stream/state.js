@@ -1,1 +1,0 @@
-window.__NUXT__=(function(a){return {staticAssetsBase:"\u002F_nuxt\u002Fstatic\u002F1796160758",layout:"default",error:a,serverRendered:true,routePath:"\u002Flive-stream",config:{name:"Jim Waring",dates:"17th August 1932 - 18th November 2026",_app:{basePath:"\u002F",assetsPath:"\u002F_nuxt\u002F",cdnURL:a}}}}(null));
