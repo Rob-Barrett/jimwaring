@@ -10,7 +10,7 @@ $highlightmuted: #f41b8ed9;
 $background: #2b3143;
 
 html {
-  font-family: 'Lato', sans-serif;
+  font-family: 'Cabin', 'Lato', sans-serif;
   font-size: 16px;
   word-spacing: 1px;
   -ms-text-size-adjust: 100%;
@@ -282,8 +282,8 @@ ul {
 }
 
 .subtitle {
-  font-weight: 300;
-  font-size: 14px;
+  font-weight: 500;
+  font-size: 20px;
   color: #adb4c7;
   margin: 40px 0;
   @media screen and (max-width: 800px) {
