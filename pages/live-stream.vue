@@ -7,8 +7,7 @@
       <!-- CONTENT START -->
       <h1 class="title">Service Livestream</h1>
       <p>If you are unable to attend in person, we hope that you will join us virtually. The service will be held at <strong>2:30pm, on Wednesday 9th December</strong>, at Arun Crematorium.</p>
-      <p>Click the following button to access the livestream:</p>
-      <p><strong><a class="button" target="_blank" rel=”noopener” href="https://watch.obitus.com">Livestream - watch.obitus.com</a></strong></p>
+      <p><strong><a class="button" target="_blank" rel=”noopener” href="https://watch.obitus.com">Click here to access the livestream</a></strong></p>
       <p>You will need the following username and password. You can click the icon to the right of each to copy the text.</p>
       <ul class="fa-ul">
         <ListItem>Username: <span class="highlight">muqo9829</span> <CopyButton text="muqo9829"></CopyButton></ListItem>
